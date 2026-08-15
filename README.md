@@ -1,3 +1,5 @@
+
+
 # WARNING: This pod is no longer maintained
 
 NSDate+RelativeTime
@@ -13,7 +15,7 @@ dates but future dates as well.
 * Add the files to your project manually or via
 [Cocoapods](http://cocoapods.org) (`pod 'NSDate+RelativeTime', '~> 1.0'`)
 * Import `NSDate+RelativeTime.h` into the class.
-* Call the `relativeTime` method on an NSDate to get the relative time.
+* Call the `relativeTime` method on an NSDate to get the relative time string.
 
 ## Tests
 The tests are in `NSDate+RelativeTimeTests.m` and require Kiwi to run.
